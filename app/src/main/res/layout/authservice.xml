@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <!-- ЛОГОТИП -->
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:src="@drawable/frame"
+        android:contentDescription="Логотип"
+        android:scaleType="fitCenter" />
+
+    <!-- ПОЛЕ ЛОГИН -->
+    <LinearLayout
+        android:id="@+id/loginField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/logoImage"
+        android:layout_marginTop="40dp"
+        android:orientation="horizontal"
+        android:background="@android:drawable/editbox_background"
+        android:padding="4dp">
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/person"
+            android:padding="8dp"
+            android:contentDescription="Иконка пользователя" />
+
+        <EditText
+            android:id="@+id/etUsername"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введите логин"
+            android:inputType="textPersonName"
+            android:background="@android:color/transparent"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <!-- ПОЛЕ ПАРОЛЬ -->
+    <LinearLayout
+        android:id="@+id/passwordField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/loginField"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"
+        android:background="@android:drawable/editbox_background"
+        android:padding="4dp">
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/lock"
+            android:padding="8dp"
+            android:contentDescription="Замок" />
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Введите пароль"
+            android:inputType="textPassword"
+            android:background="@android:color/transparent"
+            android:textSize="16sp" />
+
+        <ImageView
+            android:id="@+id/ivTogglePassword"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/yeas"
+            android:padding="8dp"
+            android:contentDescription="Показать/скрыть пароль"
+            android:clickable="true"
+            android:focusable="true" />
+    </LinearLayout>
+
+    <!-- ТЕКСТ "ЗАРЕГИСТРИРОВАТЬСЯ" (оранжевый) -->
+    <TextView
+        android:id="@+id/tvRegister"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/passwordField"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:text="Зарегистрироваться"
+        android:textColor="#FFA500"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="@android:color/transparent" />
+
+    <!-- ОРАНЖЕВАЯ ЗАКРУГЛЁННАЯ КНОПКА -->
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="40dp"
+        android:text="Авторизоваться"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:backgroundTint="#FFA500"
+        app:cornerRadius="12dp" />
+
+</RelativeLayout>
