@@ -137,7 +137,7 @@
 
     </LinearLayout>
 
-    <!-- КНОПКА СБРОСИТЬ НАСТРОЙКИ -->
+
     <Button
         android:id="@+id/btnReset"
         android:layout_width="match_parent"
